@@ -223,6 +223,7 @@
         .hm-banner-dot[aria-current="true"]::after { background: #c4b5fd; transform: scale(1.3); }
         .hm-banner-repeat + .hm-banner-repeat { display: none; }
         @media (min-width: 1024px) {
+            .hm-banner { max-width: 106.5rem; } /* 3 × 536px + two gaps and side padding */
             .hm-banner-slide { flex-basis: calc((100% - 2 * var(--hm-gap)) / 3); }
             .hm-banner-repeat + .hm-banner-repeat { display: flex; }
         }
