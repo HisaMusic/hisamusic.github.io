@@ -277,7 +277,7 @@
         }
         function restart() {
             clearInterval(timer);
-            if (!reduced.matches && !hovered && !focused && !document.hidden && last > 0) timer = setInterval(() => go(index + 1), 5000);
+            if (!reduced.matches && !hovered && !focused && !document.hidden && last > 0) timer = setInterval(() => go(index + 1), 7000);
         }
         function layout() {
             last = slides.length - 1;
